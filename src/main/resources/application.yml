@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: obsidian-telegram-sync
+  datasource:
+    url: ${DATABASE_URL}
+    username: ${DATABASE_USER}
+    password: ${DATABASE_PASS}
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+
+telegram:
+  bot:
+    token: ${TELEGRAM_TOKEN}
+
+github:
+  username: ${GITHUB_USERNAME}
+  repo: ${GITHUB_REPO}
+  token: ${GITHUB_TOKEN}
